@@ -31,24 +31,24 @@ jobs:
     - name: Install backend dependencies
       working-directory: ./backend
       run: npm ci
-      
-    - name: Run backend tests
-      working-directory: ./backend
-      run: npm test --if-present
 
     - name: Build backend
       working-directory: ./backend
       run: npm run build
+
+    - name: Run backend tests
+      working-directory: ./backend
+      run: npm test --if-present
 
       #Frontend
     - name: Install frontend dependencies
       working-directory: ./frontend
       run: npm ci
 
-    - name: Run frontend tests
-      working-directory: ./frontend
-      run: npm test --if-present
-
     - name: Build frontend
       working-directory: ./frontend
       run: npm run build
+      
+    - name: Run frontend tests
+      working-directory: ./frontend
+      run: npm test --if-present
