@@ -4,7 +4,7 @@
 open powershell in backend folder and enter:
 npm run start
 
-open powershell in frontend folder and enter:
+open seperate powershell in frontend folder and enter:
 npm run start
 
 ========
